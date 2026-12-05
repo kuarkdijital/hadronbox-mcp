@@ -1,0 +1,46 @@
+{
+  "name": "@hadronbox/mcp",
+  "version": "0.1.0",
+  "description": "MCP server (stdio) for hadronbox.tr sandbox machines: create machines, run commands, read and write files",
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://hadronbox.tr/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kuarkdijital/hadronbox-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kuarkdijital/hadronbox-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sandbox",
+    "ai-agents",
+    "hadronbox"
+  ],
+  "bin": {
+    "hadronbox-mcp": "dist/hadronbox-mcp.js"
+  },
+  "files": [
+    "dist/hadronbox-mcp.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "prepack": "node build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "check:pack": "node scripts/check-pack.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.2",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
